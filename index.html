@@ -7,7 +7,7 @@
       <h1><b>ENG0018 Computer Laboratory 2026/27</b></h1>
       <h2>Student URN: 6976950 </h2>
     <hr>
-    <h2 style="font-family:calibri;"><b>Conference paper: Generative AI in Video Games (temp name)</b></h2>
+    <h2 style="font-family:calibri;"><b>Conference paper: Generative AI's role in the creation of video games</b></h2>
     <hr>
 
         <!style for tables>
@@ -71,10 +71,9 @@
     <hr>
     <h3 id="Abstract">Abstract</h3>
     </p>
-
     <p class="ex1">
     <pre>
-    
+    Generative artificial intelligence (AI) can produce code, text, images and 3D models from simple written instructions, and is spreading quickly through the gaming industry. This article reviews recent research to examine how far AI can help to create games, from programming, art and 3D modelling. The evidence shows clear benefits for early-stage work: an AI coding assistant made programmers 55.8% faster on a simple task, and brainstorming is the most common use among game designers. However, AI-generated code works mainly for simple tasks. 3D models and background art usually need substantial editing, which cancels out much of the time saved. Developers also raise concerns about copyright, originality and junior jobs, as 52% of industry professionals now view the technology negatively. The article concludes that generative AI currently works best as an assistant to skilled developers rather than a replacement for them.
     </pre>
     </p>
 
@@ -83,7 +82,7 @@
     <h3 id="Introduction">Introduction</h3>
     <p class="ex1">
     <pre id="Introduction_InText">
-    INTRO
+    Making a modern video game often takes large teams several years, from writing code to building characters, objects and landscapes. Generative artificial intelligence (AI), which is a software that creates new text, images, code or 3D shapes from a short written instruction called a prompt, promises to speed up much of this work. In a survey of more than 2,300 games industry professionals, 36% said they used generative AI in their job, and code assistance was one of the most common tasks (<a href="#Elderkin2026">Elderkin, 2026</a>). Yet the same survey found that 52% believed the technology was harming the industry. This article examines how far generative AI can really help to create a video game, from writing code to building levels, art and 3D models, and what limits its usefulness. First, its use in programming is discussed, followed by level and story design and then art and 3D modelling. Finally, the practical, legal and ethical concerns raised by developers.
     </pre>
     </p>
 
@@ -92,55 +91,44 @@
  
 
     <h3 id="Analysis and discussion">Analysis and discussion</h3>
-    <p id="Analysis_InText">
-    
-    Table 1:
+    <div id="Analysis_InText">
+    <h4>Writing game code</h4>
+    <p>Programming is one of the clearest uses of generative AI. Large language models (LLMs) are AI systems trained on huge amounts of text to predict the next word, and because that text includes public code, they can also write programs. In a controlled experiment, programmers given the AI coding assistant GitHub Copilot completed a web server task 55.8% faster than a group without it (<a href="#Peng2023">Peng et al., 2023</a>). In games, 73.8% of professionals in one survey used generative AI for programming (<a href="#Alharthi2025">Alharthi, 2025</a>). However, the gains appear smaller in real game projects. Reviewing ten studies of developers, <a href="#Ternar2025">Ternar et al. (2025)</a> found that LLMs helped with scripting and with learning to program, but code generated inside a game engine worked only for simple tasks, and users still needed programming skills to check it. The Copilot experiment also used a short, well-defined exercise rather than a full game, so its 55.8% figure is likely to be a best case.</p>
+    <h4>Designing levels and stories</h4>
+    <p>Generative AI can also create game content. Games have long used procedural content generation (PCG), where rules written by programmers automatically build levels or maps, but LLMs allow designers to describe what they want in ordinary language. <a href="#Gallotta2024">Gallotta et al. (2024)</a> review examples in which language models produced Sokoban puzzle levels, Super Mario Bros levels and Minecraft buildings. They also describe LLMs acting as design assistants that suggest ideas for a human designer to develop, and note that most current use is at this early ideas stage. Survey data supports this: brainstorming was the most common use of generative AI among game design professionals, while automatic level generation was much less common (<a href="#Alharthi2025">Alharthi, 2025</a>), as shown in Table 1. A key barrier to fully automatic level design is the shortage of high-quality example data, much of which is owned by game companies (<a href="#Gallotta2024">Gallotta et al., 2024</a>).</p>
+    <p id="Table1"><b>Table 1. Tasks for which 42 game design professionals reported using generative AI</b> (adapted from <a href="#Alharthi2025">Alharthi, 2025</a>)</p>
     <table>
-    <tr>
-      <th>[Column 1 heading]</th>
-      <th>[Column 2 heading]</th>
-    </tr>
-    <tr>
-      <td>[data]</td>
-      <td>[data]</td>
-    </tr>
-    <tr>
-      <td>[data]</td>
-      <td>[data]</td>
-    </tr>
-    <tr>
-      <td>[data]</td>
-      <td>[data]</td>
-    </tr>
-    <tr>
-      <td>[data]</td>
-      <td>[data]</td>
-    </tr>
-    <tr>
-      <td>[data]</td>
-      <td>[data]</td>
-    </tr>
+    <tr><th>Development task</th><th>Professionals using generative AI (%)</th></tr>
+    <tr><td>Ideation and brainstorming</td><td>90.5</td></tr>
+    <tr><td>Asset creation (art and models)</td><td>83.3</td></tr>
+    <tr><td>Programming</td><td>73.8</td></tr>
+    <tr><td>Narrative and dialogue</td><td>66.7</td></tr>
+    <tr><td>Music and sound</td><td>47.6</td></tr>
+    <tr><td>Procedural level generation</td><td>28.6</td></tr>
+    <tr><td>Playtesting and quality assurance</td><td>11.9</td></tr>
     </table>
+    <p>Table 1 shows that generative AI is used most for creative starting points and art, and least for testing finished games.</p>
+    <h4>Creating art and 3D models</h4>
+    <p>Art is where generative AI is most visible to players. Text-to-image tools, which turn a prompt into a picture, are widely used for concept art, and at least 17% of games released on the Steam store now disclose some use of AI to create content, up from 1% the year before (<a href="#Ternar2025">Ternar et al., 2025</a>). Producing 3D models, the digital objects that players see and move around in a game world, is harder. <a href="#Poole2023">Poole et al. (2023)</a> showed with a system called DreamFusion that a 3D object can be built from a text description by repeatedly comparing pictures of it, taken from many angles, against an existing 2D image generator, so no 3D training data was needed. This was an important research step, but studio results still fall short. <a href="#Ternar2025">Ternar et al. (2025)</a> report that unedited 3D outputs are rarely suitable for direct use, and that image generation did not speed up the production of background art once editing and fitting it into the game were included.</p>
+    <h4>Limits and concerns</h4>
+    <p>These practical limits sit alongside wider concerns. LLMs can "hallucinate", producing confident but wrong output, and running them requires costly computing power and energy (<a href="#Gallotta2024">Gallotta et al., 2024</a>). Copyright is also uncertain, because AI models are trained on existing creative work and fully automated output may not be protected by copyright in the USA (<a href="#Gallotta2024">Gallotta et al., 2024</a>). Over 60% of professionals surveyed by <a href="#Alharthi2025">Alharthi (2025)</a> feared that AI might reduce originality, and many worried about fewer jobs for junior artists. Such worries help to explain why the share of industry professionals who view generative AI negatively rose from 18% to 52% in two years (<a href="#Elderkin2026">Elderkin, 2026</a>).</p>
+    <h4>Conclusion</h4>
+    <p>This article set out to examine how far generative AI can help to create video games. The sources suggest that it is already useful for brainstorming, prototyping, simple code and concept art, where it can save time. However, it does not yet replace skilled developers, because its code, art and especially 3D models usually need expert checking and editing before they can be used, so much of the time saved early on is spent later. Technical progress is also moving faster than answers to questions about copyright, jobs and creativity. For now, generative AI is best seen as an assistant that supports human developers, rather than a tool that can build games on its own.</p>
+    </div>
    
 
     <hr>
     <h3 id="References">References</h3>
 
-  <p>
-  <pre>
-  REF 1 <a href="[URL]">[URL]</a>]
-
-  REF 2
-
-  REF 3
-
-  REF 4
-  </pre>
-
-  </p>
+    <p id="Alharthi2025">Alharthi, S.A. (2025) 'Generative AI in game design: enhancing creativity or constraining innovation?', <i>Journal of Intelligence</i>, 13(6), 60. Available at: <a href="https://doi.org/10.3390/jintelligence13060060" target="_blank">https://doi.org/10.3390/jintelligence13060060</a> (Accessed: 10 December 2026).</p>
+    <p id="Elderkin2026">Elderkin, B. (2026) <i>GDC 2026 State of the Game Industry reveals impact of layoffs, generative AI, and more</i>. Available at: <a href="https://gdconf.com/article/gdc-2026-state-of-the-game-industry-reveals-impact-of-layoffs-generative-ai-and-more/" target="_blank">https://gdconf.com/article/gdc-2026-state-of-the-game-industry-reveals-impact-of-layoffs-generative-ai-and-more/</a> (Accessed: 10 December 2026).</p>
+    <p id="Gallotta2024">Gallotta, R. et al. (2024) 'Large language models and games: a survey and roadmap', <i>IEEE Transactions on Games</i>. doi:10.1109/TG.2024.3461510. Available at: <a href="https://arxiv.org/abs/2402.18659" target="_blank">https://arxiv.org/abs/2402.18659</a> (Accessed: 10 December 2026).</p>
+    <p id="Peng2023">Peng, S. et al. (2023) <i>The impact of AI on developer productivity: evidence from GitHub Copilot</i>. arXiv [Preprint]. Available at: <a href="https://arxiv.org/abs/2302.06590" target="_blank">https://arxiv.org/abs/2302.06590</a> (Accessed: 10 December 2026).</p>
+    <p id="Poole2023">Poole, B. et al. (2023) 'DreamFusion: text-to-3D using 2D diffusion', <i>International Conference on Learning Representations (ICLR 2023)</i>, Kigali, Rwanda. Available at: <a href="https://arxiv.org/abs/2209.14988" target="_blank">https://arxiv.org/abs/2209.14988</a> (Accessed: 10 December 2026).</p>
+    <p id="Ternar2025">Ternar, A. et al. (2025) <i>Generative AI in game development: a qualitative research synthesis</i>. arXiv [Preprint]. Available at: <a href="https://arxiv.org/abs/2509.11898" target="_blank">https://arxiv.org/abs/2509.11898</a> (Accessed: 10 December 2026).</p>
 
     <hr>
-    <video src="[YOUR PRESENTATION FILE NAME].mp4" width="800" height="450" controls>
+    <video src="[notdoneyet].mp4" width="800" height="450" controls>
     </video>
 
 
@@ -186,7 +174,7 @@
         await getLastUpdatedTime();
         alert("Last modified time has been successfully verified from GitHub API.");
     }
-    window.onload = getLastUpdatedTime;
+    window.addEventListener('load', getLastUpdatedTime);
 </script>
 
 
@@ -213,8 +201,9 @@
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
 
-  window.onload = displayTotalWordCount;
+  window.addEventListener('load', displayTotalWordCount);
 </script>
 
 </body>
 </html>
+
